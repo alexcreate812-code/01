@@ -1,0 +1,574 @@
+System stability post-reboot report 
+Generated: 05.06.2026 12:47:48,96 
+Computer: LAPTOP-40NA2510 
+User: 1 
+ 
+=== Current repair registry keys === 
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize
+    EnableTransparency    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\GameDVR
+    AppCaptureEnabled    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\System\GameConfigStore
+    GameDVR_Enabled    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\Software\Microsoft\GameBar
+    AutoGameModeEnabled    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\Software\Microsoft\GameBar
+    UseNexusForGameBarEnabled    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\Control Panel\Desktop\WindowMetrics
+    MinAnimate    REG_SZ    0
+
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\DWM
+    EnableAeroPeek    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+    TaskbarAnimations    REG_DWORD    0x0
+
+
+HKEY_CURRENT_USER\Software\Microsoft\Avalon.Graphics
+    DisableHWAcceleration    REG_DWORD    0x1
+
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm
+    OverlayTestMode    REG_DWORD    0x5
+
+
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\GraphicsDrivers
+    HwSchMode    REG_DWORD    0x1
+
+ 
+=== Codex Local State hardware acceleration === 
+hardware_acceleration_mode_enabled=False
+hardware_acceleration_mode_previous=True
+ 
+=== Recent System errors/warnings summary, last 12 hours === 
+
+Count Name                                         
+----- ----                                         
+  994 CProCtrl | 256 | L2                          
+    6 Microsoft-Windows-DistributedCOM | 10010 | L2
+
+
+
+ 
+=== Recent Application errors/warnings summary, last 12 hours === 
+
+Count Name                                    
+----- ----                                    
+   64 Microsoft-Windows-AppModel-State |  | L3
+    6 MsiInstaller | 11730 | L2               
+    3 Microsoft-Windows-Perflib |  | L3       
+    1 Application Hang | 1002 | L2            
+
+
+
+ 
+=== Recent Application hangs, last 12 hours === 
+Event[0]:
+  Log Name: Application
+  Source: Application Hang
+  Date: 2026-06-05T02:06:27.5050000Z
+  Event ID: 1002
+  Task: N/A
+  Level: Error
+  Opcode: Info
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+The program GameBar.exe version 7.326.5041.0 stopped interacting with Windows and was closed. To see if more information about the problem is available, check the problem history in the Security and Maintenance control panel.
+ Process ID: 68f4
+ Start Time: 01dcf47684f91d44
+ Termination Time: 4294967295
+ Application Path: C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_7.326.5041.0_x64__8wekyb3d8bbwe\GameBar.exe
+ Report Id: de9b8ef1-123c-4993-b4d5-f88cbc175117
+ Faulting package full name: Microsoft.XboxGamingOverlay_7.326.5041.0_x64__8wekyb3d8bbwe
+ Faulting package-relative application ID: App
+ Hang type: Quiesce
+
+
+ 
+=== Recent CryptoPro CProCtrl errors, last 12 hours === 
+Event[0]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:10.7180000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[1]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:10.7180000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\crypt32.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\crypt32.dll"
+
+Event[2]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:10.7500000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[3]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:10.7500000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[4]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:11.0100000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[5]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:11.0120000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\crypt32.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\crypt32.dll"
+
+Event[6]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:11.2120000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[7]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:03:11.9970000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\msi.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\msi.dll"
+
+Event[8]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.1940000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[9]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2120000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\crypt32.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\crypt32.dll"
+
+Event[10]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2190000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[11]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2240000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[12]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2340000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\crypt32.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\crypt32.dll"
+
+Event[13]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2340000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\msi.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\msi.dll"
+
+Event[14]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2370000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[15]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2380000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[16]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2560000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\msi.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\msi.dll"
+
+Event[17]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2720000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\SysWOW64\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\SysWOW64\sspicli.dll"
+
+Event[18]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2740000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\SysWOW64\crypt32.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\SysWOW64\crypt32.dll"
+
+Event[19]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2780000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\SysWOW64\schannel.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\SysWOW64\schannel.dll"
+
+Event[20]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.2820000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[21]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.3370000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[22]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.3380000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[23]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.5660000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[24]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.5690000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[25]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.6480000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+Event[26]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.6820000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\msi.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\msi.dll"
+
+Event[27]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.6970000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\msi.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\msi.dll"
+
+Event[28]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.7650000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\cryptsp.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\cryptsp.dll"
+
+Event[29]:
+  Log Name: System
+  Source: CProCtrl
+  Date: 2026-06-05T01:04:11.7650000Z
+  Event ID: 256
+  Task: N/A
+  Level: Error
+  Opcode: N/A
+  Keyword: Classic
+  User: N/A
+  User Name: N/A
+  Computer: LAPTOP-40NA2510
+  Description: 
+Checksum validation error. File Key: C:\WINDOWS\system32\sspicli.dll. The cause of the error may be operating system update or incorrect installation of CryptoPro CSP.  Reinstall CryptoPro CSP or update the checksum of the system library in the registry by running as administrator: start cpverify -addreg -file "C:\WINDOWS\system32\sspicli.dll"
+
+ 
+=== Repair verdict === 
+Verification window: since repair marker 2026-06-05T09:06:33.1014799Z
+PASS: Transparency disabled -- EnableTransparency=0
+PASS: GameDVR capture disabled -- AppCaptureEnabled=0
+PASS: GameDVR global disabled -- GameDVR_Enabled=0
+PASS: GameBar auto mode disabled -- AutoGameModeEnabled=0
+PASS: GameBar Nexus disabled -- UseNexusForGameBarEnabled=0
+PASS: Aero Peek disabled -- EnableAeroPeek=0
+PASS: Taskbar animations disabled -- TaskbarAnimations=0
+PASS: WPF hardware acceleration disabled -- DisableHWAcceleration=1
+PASS: DWM MPO disabled -- OverlayTestMode=5
+PASS: HAGS disabled -- HwSchMode=1
+PASS: Codex hardware acceleration disabled -- hardware_acceleration_mode_enabled=False
+PASS: No new CryptoPro checksum errors after repair window -- CProCtrl count since repair marker 2026-06-05T09:06:33.1014799Z = 0
+PASS: No new application hangs after repair window -- Application Hang count since repair marker 2026-06-05T09:06:33.1014799Z = 0
+PASS: No new application crashes after repair window -- Application Error count since repair marker 2026-06-05T09:06:33.1014799Z = 0
+VERDICT=PASS
+ 
+Report saved: C:\Users\1\Desktop\claude\system-stability-after-reboot-report.txt 

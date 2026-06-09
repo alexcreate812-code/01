@@ -1,0 +1,158 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+artifacts/figma-mirror.json
+generated-images/
+mcp-servers/
+.mcp.json
+MH_wordpress-main.zip
+beton_*.jpg
+.claude/worktrees/
+.claude/scheduled_tasks.lock
+.chrome-pid
+
+# Large ZIP archives (use Drive/storage)
+*.zip
+!modern-house-wp-fixed.zip
+
+# Original video/ rule kept
+video/
+presentations/images/*.zip
+presentations/pdf_pages/
+
+# === BACKUP REPO: code/text/docs only — exclude all binary media ===
+# Images (kept on Google Drive, not in git)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.heic
+*.heif
+*.JPG
+*.JPEG
+*.PNG
+# Video
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mkv
+*.m4v
+# Audio
+*.mp3
+*.wav
+*.aif
+*.aiff
+*.flac
+*.m4a
+*.ogg
+# Documents (binary)
+*.pdf
+*.psd
+*.ai
+*.fig
+*.sketch
+*.indd
+*.afdesign
+*.afphoto
+# Office
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+# Archives
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+
+# Keep SVG (text-based, lightweight)
+!*.svg
+
+# Local scratch / large duplicates
+audit_tmp/
+_legacy/
+MH_wordpress_extracted/
+modern-house-wp-fixed.zip
+
+# Raw site exports / source dumps used as local inputs
+**/site/_incoming/
+modern-house/site/source-photos-project*/
+modern-house/site/new99/
+modern-house/site/photo-bank-*/processed/
+
+# Local Codex/agent runtime state
+.agents/
+.cache/
+.codex/
+.codex-tmp/
+.config/
+.higgsfield-env/
+.local/
+.npm-cache/
+.playwright-browsers/
+.tmp/
+.trash/
+.xdg-data/
+downloaded-skills/
+codex-state-backup-*/
+codex-ui-repair-*.log
+codex-deep-reset-*.log
+codex-software-rendering-launch.log
+
+# Nested app repositories are managed separately; do not let the outer
+# workspace try to add them as embedded Git repositories.
+wizhevsky/site/next-site/
+
+# Claude/Codex imported skill packs and temporary agent notes
+.claude/skills/
+.claude/agents/
+
+# Local run logs and generated debug payloads
+*.log
+*.err.log
+*.out.log
+debug.log
+screenshot_error.*
+partner_response.json
+portfolio_response.json
+cUsers1Desktopclaudeaudit_tmpyandex_root.json
+
+# Auto-generated previews / temp screenshots
+/_*.png
+/_*.tsv
+/_*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets (defence-in-depth — never commit anything matching)
+**/secrets/
+**/credentials*.json
+**/service-account*.json
+*.pem
+*.key
+
+# Codex desktop stability mode.
+# This workspace contains many generated brand artefacts, imported site exports,
+# nested app repos, browser profiles, and one-off repair files. Codex desktop
+# currently computes branch diff stats by staging untracked files internally;
+# hiding untracked files prevents startup hangs while preserving tracked changes.
+*
+
+# Keep this ignore file visible if it is copied into a fresh repo.
+!.gitignore

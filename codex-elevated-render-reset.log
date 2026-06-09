@@ -1,0 +1,28 @@
+[05.06.2026 12:37:38,15] elevated render reset started 
+script=C:\Users\1\Desktop\claude\tools\repair-codex-ui.ps1 
+[05.06.2026 12:37:38,17] running profile/cache reset without in-script restart 
+Starting Codex UI repair.
+Log: C:\Users\1\Desktop\claude\codex-ui-repair-20260605-123738.log
+Resolved Codex executable from running process: C:\Program Files\WindowsApps\OpenAI.Codex_26.602.3474.0_x64__2p2nqsd0c76g0\app\Codex.exe
+Stopping process codex pid=1008.
+Stopping process Codex pid=1664.
+Stopping process Codex pid=2768.
+Stopping process Codex pid=3048.
+Stopping process Codex pid=3324.
+Stopping process Codex pid=3568.
+Stopping process Codex pid=4936.
+Stopping process Codex pid=6300.
+Stopping process Codex pid=8228.
+Stopping process codex pid=9196.
+Stopping process Codex pid=15932.
+Renamed: C:\Users\1\AppData\Roaming\Codex\web\Codex -> C:\Users\1\AppData\Roaming\Codex\web\Codex.profile-reset-20260605-123738
+Created fresh profile root: C:\Users\1\AppData\Roaming\Codex\web\Codex
+Created fresh Chromium Local State: C:\Users\1\AppData\Roaming\Codex\web\Codex\Local State
+Updated Chromium Local State: disabled hardware acceleration. Backup: C:\Users\1\AppData\Roaming\Codex\web\Codex\Local State.bak-20260605-123738
+Renamed: C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache -> C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache.reset-20260605-123738
+Renamed: C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\TempState -> C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\TempState.reset-20260605-123738
+Codex UI repair finished.
+[05.06.2026 12:37:40,79] repair script exited with code 0 
+[05.06.2026 12:37:40,80] broadcasting environment update 
+[05.06.2026 12:37:50,37] launching Codex via AppsFolder 
+[05.06.2026 12:37:50,37] elevated render reset finished 

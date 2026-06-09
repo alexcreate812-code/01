@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <title>Open Vercel Auth</title>
+  <hta:application id="app" applicationname="Open Vercel Auth" border="thin" caption="yes" showintaskbar="yes" singleinstance="no" windowstate="normal" />
+  <script>
+    window.onload = function () {
+      var url = "https://vercel.com/oauth/device?user_code=XPBQ-VVCJ";
+      document.getElementById("link").href = url;
+      document.getElementById("link").innerText = url;
+      try { new ActiveXObject("WScript.Shell").Run('"' + url + '"', 1, false); } catch (e) {}
+    };
+  </script>
+</head>
+<body style="font-family:Segoe UI,Arial,sans-serif;padding:24px;max-width:720px">
+  <h2>Vercel authorization</h2>
+  <p>Code: <strong>XPBQ-VVCJ</strong></p>
+  <p><a id="link" href="#">Open Vercel auth</a></p>
+</body>
+</html>

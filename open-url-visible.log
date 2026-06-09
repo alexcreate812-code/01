@@ -1,0 +1,21 @@
+[2026-06-05 14:16:32] Opening URL: https://vercel.com/oauth/device?user_code=XPBQ-VVCJ
+[2026-06-05 14:16:32] User: CodexSandboxOnline, Session: 1
+[2026-06-05 14:16:32] Trying explorer.exe URL handler.
+[2026-06-05 14:16:34] Trying Edge explicit new window.
+[2026-06-05 14:16:36] Trying ShellExecute UseShellExecute.
+[2026-06-05 14:16:39] AppActivate Microsoft Edge result: False
+[2026-06-05 14:16:39] Open URL routine finished.
+[2026-06-05 14:17:26] Opening URL: https://vercel.com/oauth/device?user_code=XPBQ-VVCJ
+[2026-06-05 14:17:26] User: CodexSandboxOnline, Session: 1
+[2026-06-05 14:17:26] Trying explorer.exe URL handler.
+[2026-06-05 14:17:28] Trying Edge isolated app window.
+[2026-06-05 14:17:30] Trying ShellExecute UseShellExecute.
+[2026-06-05 14:17:33] AppActivate Microsoft Edge result: False
+[2026-06-05 14:17:33] Open URL routine finished.
+[2026-06-05 14:30:29] Opening URL: https://vercel.com/oauth/device?user_code=WQFD-QJKT
+[2026-06-05 14:30:29] User: CodexSandboxOnline, Session: 1
+[2026-06-05 14:30:29] Trying explorer.exe URL handler.
+[2026-06-05 14:30:31] Trying Edge isolated app window.
+[2026-06-05 14:30:33] Trying ShellExecute UseShellExecute.
+[2026-06-05 14:30:35] AppActivate Microsoft Edge result: False
+[2026-06-05 14:30:35] Open URL routine finished.

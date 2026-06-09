@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    },
+    "gemini-image-generator": {
+      "command": "C:\\Users\\1\\.local\\bin\\uv.exe",
+      "args": [
+        "--directory",
+        "C:\\Users\\1\\Desktop\\claude\\mcp-servers\\gemini-image",
+        "run",
+        "mcp-server-gemini-image-generator"
+      ],
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyBSzBnFNSmbctIr_98yzm3eb1O4M_p5K5I",
+        "OUTPUT_IMAGE_PATH": "C:\\Users\\1\\Desktop\\claude\\generated-images"
+      }
+    },
+    "polza-ai": {
+      "type": "http",
+      "url": "https://polza.ai/api/mcp",
+      "headers": {
+        "Authorization": "Bearer polza_26d1d0a2027f9d82d9a0f11db8327c58f7fc45a5b746261391169388ee598843"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    },
+    "gemini-image-generator": {
+      "command": "C:\\Users\\YOUR_USERNAME\\.local\\bin\\uv.exe",
+      "args": [
+        "--directory",
+        "C:\\path\\to\\project\\mcp-servers\\gemini-image",
+        "run",
+        "mcp-server-gemini-image-generator"
+      ],
+      "env": {
+        "GEMINI_API_KEY": "your_gemini_api_key_here",
+        "OUTPUT_IMAGE_PATH": "C:\\path\\to\\project\\generated-images"
+      }
+    }
+  }
+}

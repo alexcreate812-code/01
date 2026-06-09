@@ -1,0 +1,8 @@
+[05.06.2026 14:51:47,27] Installing Codex URL Opener Bridge 
+Root=C:\Users\1\Desktop\claude\ 
+Bridge=C:\Users\1\Desktop\claude\tools\codex-url-opener-bridge.ps1 
+Queue=C:\Users\1\Desktop\claude\.codex-url-opener 
+Startup=C:\Users\1\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup 
+User=1 
+Launcher=C:\Users\1\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\Codex URL Opener Bridge.cmd 
+[05.06.2026 14:51:47,34] Bridge started and installed to Startup. 

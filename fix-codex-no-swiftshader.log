@@ -1,0 +1,38 @@
+[05.06.2026 13:28:52,47] Codex no-SwiftShader fix started 
+Script=C:\Users\1\Desktop\claude\tools\launch-codex-no-swiftshader.ps1 
+Starting Codex no-SwiftShader launch.
+Log: C:\Users\1\Desktop\claude\codex-no-swiftshader-20260605-132852.log
+Removed user ANGLE_DEFAULT_PLATFORM override.
+Stopping process Codex pid=512.
+Stopping process Codex pid=3768.
+Stopping process Codex pid=4308.
+Stopping process codex pid=5088.
+Stopping process codex pid=10092.
+Stopping process Codex pid=10452.
+Failed to stop pid=: Не удается найти процесс с идентификатором процесса 10452.
+Stopping process Codex pid=11556.
+Stopping process codex pid=13424.
+Failed to stop pid=: Не удается найти процесс с идентификатором процесса 13424.
+Stopping process Codex pid=16968.
+Failed to stop pid=: Не удается найти процесс с идентификатором процесса 16968.
+Stopping process Codex pid=17708.
+Failed to stop pid=: Не удается найти процесс с идентификатором процесса 17708.
+Stopping process Codex pid=19084.
+Failed to stop pid=: Не удается найти процесс с идентификатором процесса 19084.
+Stopping process Codex pid=19888.
+Failed to stop pid=: Не удается найти процесс с идентификатором процесса 19888.
+Stopping process codex pid=20208.
+Resetting profile/cache without restart via C:\Users\1\Desktop\claude\tools\repair-codex-ui.ps1.
+Starting Codex UI repair.
+Log: C:\Users\1\Desktop\claude\codex-ui-repair-20260605-132856.log
+Resolved Codex executable from WindowsApps scan: C:\Program Files\WindowsApps\OpenAI.Codex_26.602.3474.0_x64__2p2nqsd0c76g0\app\Codex.exe
+Renamed: C:\Users\1\AppData\Roaming\Codex\web\Codex -> C:\Users\1\AppData\Roaming\Codex\web\Codex.profile-reset-20260605-132856
+Created fresh profile root: C:\Users\1\AppData\Roaming\Codex\web\Codex
+Created fresh Chromium Local State: C:\Users\1\AppData\Roaming\Codex\web\Codex\Local State
+Updated Chromium Local State: disabled hardware acceleration. Backup: C:\Users\1\AppData\Roaming\Codex\web\Codex\Local State.bak-20260605-132856
+Codex UI repair finished.
+Starting Codex without SwiftShader: C:\Program Files\WindowsApps\OpenAI.Codex_26.602.3474.0_x64__2p2nqsd0c76g0\app\Codex.exe
+Direct launch failed: Не удается выполнить команду из-за следующей ошибки: Отказано в доступе.
+Fallback launch via AppsFolder.
+Codex no-SwiftShader launch finished.
+[05.06.2026 13:28:58,81] Codex no-SwiftShader fix finished with code 0. 

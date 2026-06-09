@@ -1,0 +1,51 @@
+2026-06-05T07:52:02.1892889+03:00 Starting Codex UI repair.
+2026-06-05T07:52:02.2361626+03:00 Log: C:\Users\1\Desktop\claude\codex-ui-repair-20260605-075202.log
+2026-06-05T07:52:02.2986608+03:00 Resolved Codex executable from running process: C:\Program Files\WindowsApps\OpenAI.Codex_26.602.3474.0_x64__2p2nqsd0c76g0\app\Codex.exe
+2026-06-05T07:52:02.3813296+03:00 Stopping process Codex pid=3992.
+2026-06-05T07:52:02.4125882+03:00 Stopping process Codex pid=4260.
+2026-06-05T07:52:02.4769422+03:00 Failed to stop pid=4260: Cannot stop process "Codex (4260)" because of the following error: Access is denied
+2026-06-05T07:52:02.6140498+03:00 taskkill fallback for pid=4260: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:02.6296721+03:00 Stopping process codex pid=4344.
+2026-06-05T07:52:02.6452997+03:00 Failed to stop pid=4344: Cannot find a process with the process identifier 4344.
+2026-06-05T07:52:02.7234199+03:00 taskkill fallback for pid=4344: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:02.7234199+03:00 Stopping process Codex pid=4552.
+2026-06-05T07:52:02.7546729+03:00 Failed to stop pid=4552: Cannot find a process with the process identifier 4552.
+2026-06-05T07:52:02.8484297+03:00 taskkill fallback for pid=4552: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:02.8640491+03:00 Stopping process Codex pid=18180.
+2026-06-05T07:52:02.8842037+03:00 Failed to stop pid=18180: Cannot find a process with the process identifier 18180.
+2026-06-05T07:52:02.9488400+03:00 taskkill fallback for pid=18180: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:02.9488400+03:00 Stopping process Codex pid=18632.
+2026-06-05T07:52:02.9488400+03:00 Failed to stop pid=18632: Cannot find a process with the process identifier 18632.
+2026-06-05T07:52:03.0269649+03:00 taskkill fallback for pid=18632: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:03.0269649+03:00 Stopping process Codex pid=19972.
+2026-06-05T07:52:03.0269649+03:00 Failed to stop pid=19972: Cannot find a process with the process identifier 19972.
+2026-06-05T07:52:03.0894660+03:00 taskkill fallback for pid=19972: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:03.0894660+03:00 Stopping process codex pid=20004.
+2026-06-05T07:52:03.1050949+03:00 Failed to stop pid=20004: Cannot find a process with the process identifier 20004.
+2026-06-05T07:52:03.1675889+03:00 taskkill fallback for pid=20004: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:03.1675889+03:00 Stopping process Codex pid=20208.
+2026-06-05T07:52:03.1675889+03:00 Failed to stop pid=20208: Cannot find a process with the process identifier 20208.
+2026-06-05T07:52:03.2300907+03:00 taskkill fallback for pid=20208: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:03.2457139+03:00 Stopping process Codex pid=21548.
+2026-06-05T07:52:03.2457139+03:00 Failed to stop pid=21548: Cannot find a process with the process identifier 21548.
+2026-06-05T07:52:03.3082129+03:00 taskkill fallback for pid=21548: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:03.3082129+03:00 Stopping process codex pid=21560.
+2026-06-05T07:52:03.3082129+03:00 Failed to stop pid=21560: Cannot find a process with the process identifier 21560.
+2026-06-05T07:52:03.3707182+03:00 taskkill fallback for pid=21560: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:03.3707182+03:00 Stopping process Codex pid=22132.
+2026-06-05T07:52:03.3863435+03:00 Failed to stop pid=22132: Cannot find a process with the process identifier 22132.
+2026-06-05T07:52:03.4332159+03:00 taskkill fallback for pid=22132: ERROR: Access denied System.Management.Automation.RemoteException
+2026-06-05T07:52:05.4347287+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex' is denied.
+2026-06-05T07:52:05.4503544+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\GPUPersistentCache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\GPUPersistentCache' is denied.
+2026-06-05T07:52:05.4548633+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\GrShaderCache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\GrShaderCache' is denied.
+2026-06-05T07:52:05.4548633+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\ShaderCache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\ShaderCache' is denied.
+2026-06-05T07:52:05.4548633+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\GPUCache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\GPUCache' is denied.
+2026-06-05T07:52:05.4705937+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\DawnGraphiteCache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\DawnGraphiteCache' is denied.
+2026-06-05T07:52:05.4705937+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\DawnWebGPUCache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\DawnWebGPUCache' is denied.
+2026-06-05T07:52:05.4806036+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\Code Cache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\Code Cache' is denied.
+2026-06-05T07:52:05.4806036+03:00 Failed to rename C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\Cache: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\Default\Cache' is denied.
+2026-06-05T07:52:05.4962466+03:00 Failed to update Local State: Access to the path 'C:\Users\1\AppData\Roaming\Codex\web\Codex\Local State.bak-20260605-075202' is denied.
+2026-06-05T07:52:05.4962466+03:00 Failed to rename C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache: Access to the path 'C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache' is denied.
+2026-06-05T07:52:05.4962466+03:00 Failed to rename C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\TempState: Access to the path 'C:\Users\1\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\TempState' is denied.
+2026-06-05T07:52:05.5605645+03:00 Failed to start Codex executable with flags: This command cannot be run due to the error: Access is denied.
+2026-06-05T07:52:05.5605645+03:00 Codex UI repair finished.

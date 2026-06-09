@@ -1,0 +1,12 @@
+[08.06.2026 23:12:53,33] Codex Proper Fix started 
+=== Codex Proper Fix ===
+Time: 06/08/2026 23:12:56
+
+=== STEP 1: Fix Windows Update ===
+  Current status: Stopped, StartType: Manual
+  After fix: Running, StartType: Automatic
+  Update pause cleared
+
+=== STEP 2: Remove CryptoPro CSP ===
+  Stopping CProCtrl driver...
+^C

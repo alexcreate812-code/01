@@ -1,0 +1,15 @@
+[09.06.2026 11:29:58,81] Clean Codex profile reset started
+ROOT=C:\Users\1\Desktop\claude\
+PORTABLE=C:\Users\1\Desktop\claude\.codex-portable
+SECRETS=C:\Users\1\Desktop\claude\.codex-secrets
+USER_CODEX=C:\Users\1\.codex
+BACKUP=C:\Users\1\Desktop\claude\.codex-portable_broken_20260609-112958,81
+Stopping stale CLI helper processes...
+Ошибка: Не удается найти процесс "node.exe".
+Ошибка: Не удается найти процесс "npm.exe".
+Ошибка: Не удается найти процесс "npx.exe".
+Ошибка: Не удается найти процесс "git.exe".
+Ошибка: Не удается найти процесс "vercel.exe".
+Renaming active portable profile to backup...
+Secrets folder preserved.
+Applying Codex Windows sandbox workaround: sandbox = "unelevated"...
