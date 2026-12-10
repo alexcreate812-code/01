@@ -1,6 +1,0 @@
-[2026-06-05 14:35:01] CurrentUser=CodexSandboxOnline CurrentSession=1
-[2026-06-05 14:35:01] Explorer pid=5964 session=1
-[2026-06-05 14:35:31] CurrentUser=CodexSandboxOnline CurrentSession=1
-[2026-06-05 14:35:31] Explorer pid=5964 session=1
-[2026-06-05 14:35:31] CreateProcessWithTokenW: "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --new-window --start-maximized "https://example.com"
-[2026-06-05 14:35:31] CreateProcessWithTokenW failed: 1314
